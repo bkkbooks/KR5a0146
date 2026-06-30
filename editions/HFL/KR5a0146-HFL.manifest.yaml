@@ -1,0 +1,76 @@
+canonical_identifier: bkk:krp/KR5a0146/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0146/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 悟真篇註釋
+  date: '2015-08-28 23:39:05.766828'
+  source:
+    repository: kanripo
+    path: KR5a0146
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0146_000-HFL.yaml, hash: 'sha256:67fe2c48b6bbfdc46567f6a90921496e8090c546afb0b1d883017a8c7e1d126f'}
+  - {seq: 1, filename: KR5a0146_001-HFL.yaml, hash: 'sha256:fbcd885f23b637530a60cdbb86bfafa38586b726093fa40372b19a03f00f7087'}
+  - {seq: 2, filename: KR5a0146_002-HFL.yaml, hash: 'sha256:2b6b4810c2a865ffa86502eef14ca5c4d402cbb8c8a2c5c48d6be217e2a4f3fa'}
+  - {seq: 3, filename: KR5a0146_003-HFL.yaml, hash: 'sha256:619e9bd1ee26645b45d8fb4ad0b0b29217fce6e7f81b94fd194fa529912fed5c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0146_000-HFL.markers.yaml, hash: 'sha256:f7246c2a8577e14a7e18fc6ecbcf6b159be01cfdaabe3ba3c21c781ec8724fbb'}
+  - {seq: 1, role: markers, filename: assets/KR5a0146_001-HFL.markers.yaml, hash: 'sha256:323acc5e1850313d296293c360ee3cc4d63d3009d21aa1a12a3014c33a599e57'}
+  - {seq: 2, role: markers, filename: assets/KR5a0146_002-HFL.markers.yaml, hash: 'sha256:8f81ce0f99d3198c6b8ba47c67f209dada6731498cfcd778d614ef43548fff4d'}
+  - {seq: 3, role: markers, filename: assets/KR5a0146_003-HFL.markers.yaml, hash: 'sha256:52c4bd995a5ae430c41e8e33c0dcd3f1bd6d4cad93d52a66f7e44b2859c2e173'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0146_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 1246
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5a0146_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 8609
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5a0146_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 15295
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5a0146_HFL_003-001a
+    span:
+    - body
+    - 0
+    - 2605
+  label: juan 003
+  type: section
+  level: 1
+hash: sha256:a69ac96c62ddaa983f1fbba85205175bbb53eb0bd64042b2ff93362eb2c30c40
